@@ -1,5 +1,5 @@
 window.EVENT_DATA = {
- "generated": "2026-11-28T00:50:30.675Z",
+ "generated": "2026-11-28T23:06:28.750Z",
  "shelfOrder": [
   "Rock & Indie",
   "Comedy",
@@ -22,66 +22,6 @@ window.EVENT_DATA = {
  ],
  "events": [
   {
-   "name": "Wundrful World Of Christmas",
-   "date": "2026-11-28",
-   "time": "",
-   "venue": "Wundr Store",
-   "category": "Other",
-   "url": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-28-11-2026/event/2500651AE02F5E56",
-   "image": "https://s1.ticketm.net/dam/a/c35/dd17dc31-4925-40aa-8509-fbb073ae3c35_ARTIST_PAGE_3_2.jpg",
-   "source": "Ticketmaster"
-  },
-  {
-   "name": "Portraits with a voice",
-   "date": "2026-11-28",
-   "time": "",
-   "venue": "See listing",
-   "category": "Other",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/portraits-with-a-voice",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/12882/images/featured-zahicb.webp",
-   "source": "City of Sydney"
-  },
-  {
-   "name": "Martin Place Christmas tree",
-   "date": "2026-11-28",
-   "time": "",
-   "venue": "Martin Place",
-   "category": "Family",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7399/images/featured-whvhhh.webp",
-   "source": "City of Sydney"
-  },
-  {
-   "name": "Martin Place Christmas Markets",
-   "date": "2026-11-28",
-   "time": "00:00",
-   "venue": "Martin Place",
-   "category": "Markets & Festivals",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/6425/images/featured-n7zdo6.webp",
-   "source": "City of Sydney"
-  },
-  {
-   "name": "Glebe Christmas Fair",
-   "date": "2026-11-28",
-   "time": "01:00",
-   "venue": "Glebe Point Road between St Johns and Parramatta roads",
-   "category": "Markets & Festivals",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/glebe-christmas-fair",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/8461/images/featured-2xrgqm.webp",
-   "source": "City of Sydney"
-  },
-  {
-   "name": "Sydney Town Hall Christmas lights show",
-   "date": "2026-11-28",
-   "time": "09:00",
-   "venue": "Sydney Town Hall",
-   "category": "Other",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/12921/images/featured-enihnu.webp",
-   "source": "City of Sydney"
-  },
-  {
    "name": "SPLIT with Our Mutual Friend, Goblin Violence, Pushkin, C'est La Vie & Bughug [ALL AGES SHOW]",
    "date": "2026-11-28",
    "time": "12:00",
@@ -92,16 +32,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "All Day I Dream of Australia | Sydney",
-   "date": "2026-11-28",
-   "time": "14:00",
-   "venue": "ivy Sydney",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/all-day-i-dream-of-australia-sydney/197441",
-   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
-   "source": "Ticketmaster"
-  },
-  {
    "name": "Macarthur Rodeo",
    "date": "2026-11-28",
    "time": "14:00",
@@ -109,6 +39,16 @@ window.EVENT_DATA = {
    "category": "Sport",
    "url": "https://www.moshtix.com.au/v2/event/macarthur-rodeo/199995",
    "image": "https://static.moshtix.com.au/uploads/d7612bf4-e71b-4dae-b0db-784a0480cdadx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "All Day I Dream of Australia | Sydney",
+   "date": "2026-11-28",
+   "time": "14:00",
+   "venue": "ivy",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/all-day-i-dream-of-australia-sydney/197441",
+   "image": "https://static.moshtix.com.au/uploads/97c816bb-652d-4dac-9809-3086bc6f7a4cx140x140",
    "source": "Moshtix"
   },
   {
@@ -130,16 +70,6 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/strategy-uk-deep-tempo-uk-syd/200789",
    "image": "https://static.moshtix.com.au/uploads/d3777323-29fd-42bf-af10-0fb01bd4ad04x140x140",
    "source": "Moshtix"
-  },
-  {
-   "name": "Australian Crawl",
-   "date": "2026-11-28",
-   "time": "18:00",
-   "venue": "Sydney Opera House - Forecourt",
-   "category": "Other Music",
-   "url": "https://www.ticketmaster.com.au/australian-crawl-sydney-28-11-2026/event/1300652EC32F522C",
-   "image": "https://s1.ticketm.net/dam/a/579/afc8b94d-bffb-47a2-82ce-091533616579_ARTIST_PAGE_3_2.jpg",
-   "source": "Ticketmaster"
   },
   {
    "name": "Sash, Friutybaachka and Bektorpetrovic - LIVE IN SYDNEY",
@@ -242,16 +172,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Carl Barron: Just Wondering Why",
-   "date": "2026-11-28",
-   "time": "20:00",
-   "venue": "State Theatre, Sydney",
-   "category": "Stage & Screen",
-   "url": "https://www.ticketmaster.com.au/carl-barron-just-wondering-why-sydney-28-11-2026/event/13006373871C5C3E",
-   "image": "https://s1.ticketm.net/dam/a/39c/8be671d4-931b-4630-9311-0a761146a39c_ARTIST_PAGE_3_2.jpg",
-   "source": "Ticketmaster"
-  },
-  {
    "name": "CARLOS VIVES & LA PROVINCIA TRIBUTE",
    "date": "2026-11-28",
    "time": "20:00",
@@ -292,16 +212,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Chinese Laundry Invites HABIBI HOUSE MAFIA [ALL NIGHT LONG] + STRANGE CADENCE FT GOOSE [EP LAUNCH]",
-   "date": "2026-11-28",
-   "time": "21:00",
-   "venue": "Chinese Laundry",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-habibi-house-mafia-all-night-long-strange-cadence-ft-goose-ep-launch-/202577",
-   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
-   "source": "Ticketmaster"
-  },
-  {
    "name": "3 YEARS OF SYBER FT. BABY DOCS + TKYO + MORE",
    "date": "2026-11-28",
    "time": "21:00",
@@ -309,6 +219,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/3-years-of-syber-ft-baby-docs-tkyo-more/200996",
    "image": "https://static.moshtix.com.au/uploads/dfee9370-6de6-48b6-89fb-95ce1f6d0f55x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Chinese Laundry Invites HABIBI HOUSE MAFIA [ALL NIGHT LONG] + STRANGE CADENCE FT GOOSE [EP LAUNCH]",
+   "date": "2026-11-28",
+   "time": "21:00",
+   "venue": "Chinese Laundry",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-habibi-house-mafia-all-night-long-strange-cadence-ft-goose-ep-launch-/202577",
+   "image": "https://static.moshtix.com.au/uploads/c227cdf6-b0ae-4f07-b08c-d0ed7322709ex140x140",
    "source": "Moshtix"
   },
   {
@@ -330,16 +250,6 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/heaps-of-house-party-016/201638",
    "image": "https://static.moshtix.com.au/uploads/e5e1d3fa-34ad-4332-84b2-ba660316d15fx140x140",
    "source": "Moshtix"
-  },
-  {
-   "name": "Above - Nov 28 ft. TSHA",
-   "date": "2026-11-28",
-   "time": "22:00",
-   "venue": "ivy Sydney",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/above-nov-28-ft-tsha/198751",
-   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
-   "source": "Ticketmaster"
   },
   {
    "name": "Sash, Friutybaachka and Bektorpetrovic - AFTERPARTY",
@@ -369,6 +279,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/-s-a-s-h-sydney-secret-guest-saturday-28th-november-/201567",
    "image": "https://static.moshtix.com.au/uploads/a7f67682-f442-4c50-b8ff-c968e42bbb04x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Above - Nov 28 ft. TSHA",
+   "date": "2026-11-28",
+   "time": "22:00",
+   "venue": "ivy",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/above-nov-28-ft-tsha/198751",
+   "image": "https://static.moshtix.com.au/uploads/a76fa939-c473-4501-a96c-e771d361aeb7x140x140",
    "source": "Moshtix"
   },
   {
@@ -402,6 +322,36 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
+   "name": "Portraits with a voice",
+   "date": "2026-11-29",
+   "time": "",
+   "venue": "See listing",
+   "category": "Other",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/portraits-with-a-voice",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/12882/images/featured-zahicb.webp",
+   "source": "City of Sydney"
+  },
+  {
+   "name": "Martin Place Christmas tree",
+   "date": "2026-11-29",
+   "time": "",
+   "venue": "Martin Place",
+   "category": "Family",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7399/images/featured-whvhhh.webp",
+   "source": "City of Sydney"
+  },
+  {
+   "name": "Martin Place Christmas Markets",
+   "date": "2026-11-29",
+   "time": "00:00",
+   "venue": "Martin Place",
+   "category": "Markets & Festivals",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/6425/images/featured-n7zdo6.webp",
+   "source": "City of Sydney"
+  },
+  {
    "name": "Rosebery Christmas Concert",
    "date": "2026-11-29",
    "time": "06:30",
@@ -409,6 +359,16 @@ window.EVENT_DATA = {
    "category": "Family",
    "url": "https://whatson.cityofsydney.nsw.gov.au/events/rosebery-christmas-concert",
    "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7223/images/featured-omeglu.webp",
+   "source": "City of Sydney"
+  },
+  {
+   "name": "Sydney Town Hall Christmas lights show",
+   "date": "2026-11-29",
+   "time": "09:00",
+   "venue": "Sydney Town Hall",
+   "category": "Other",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/12921/images/featured-enihnu.webp",
    "source": "City of Sydney"
   },
   {
@@ -480,16 +440,6 @@ window.EVENT_DATA = {
    "url": "https://www.ticketmaster.com.au/carl-barron-just-wondering-why-sydney-29-11-2026/event/13006373871D5C41",
    "image": "https://s1.ticketm.net/dam/a/39c/8be671d4-931b-4630-9311-0a761146a39c_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
-  },
-  {
-   "name": "Lvl 1 -  JC & The Tree - Lost in the Wild album release tour with support Jarrah F Smith",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/lvl-1-jc-the-tree-lost-in-the-wild-album-release-tour-with-support-jarrah-f-smith/201108",
-   "image": "https://static.moshtix.com.au/uploads/91059ba2-2a53-48f2-bb35-76e7bee61d44x140x140",
-   "source": "Moshtix"
   },
   {
    "name": "Swing West Jazz Orchestra",
@@ -660,6 +610,16 @@ window.EVENT_DATA = {
    "url": "https://www.ticketmaster.com.au/an-evening-with-anthony-scaramucci-sydney-01-12-2026/event/13006504912D2702",
    "image": "https://s1.ticketm.net/dam/a/9cc/06b5d8b0-2d43-4a1a-a12e-f937579199cc_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
+  },
+  {
+   "name": "The Entertainment Quarter Markets (EQ Markets)",
+   "date": "2026-12-01",
+   "time": "21:00",
+   "venue": "The Entertainment Quarter",
+   "category": "Markets & Festivals",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/eq-markets-every-wed-and-sat-at-the-entertainment-quarter",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/4129/images/featured-kp4wxt.webp",
+   "source": "City of Sydney"
   },
   {
    "name": "Wundrful World Of Christmas",
@@ -1080,6 +1040,16 @@ window.EVENT_DATA = {
    "url": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-05-12-2026/event/2500651AE1775F25",
    "image": "https://s1.ticketm.net/dam/a/c35/dd17dc31-4925-40aa-8509-fbb073ae3c35_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
+  },
+  {
+   "name": "Potts Point Christmas Fair",
+   "date": "2026-12-05",
+   "time": "01:00",
+   "venue": "Macleay Street and Darlinghurst Road",
+   "category": "Markets & Festivals",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/potts-point-christmas-fair",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7211/images/featured-a8c121.webp",
+   "source": "City of Sydney"
   },
   {
    "name": "The Slims pres. Slimsmas 2026",
@@ -4802,16 +4772,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "horsegiirL",
-   "date": "2027-02-10",
-   "time": "19:30",
-   "venue": "ROUNDHOUSE, SYDNEY",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/horsegiirl/201944",
-   "image": "https://static.moshtix.com.au/uploads/579d530c-6d6a-467a-8eb0-54268337f550x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "JESSE BARRERA | Sydney",
    "date": "2027-02-10",
    "time": "19:30",
@@ -4819,6 +4779,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/jesse-barrera-sydney/202617",
    "image": "https://static.moshtix.com.au/uploads/80c97977-d6d4-432b-85f7-9b78029ce56ex140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "horsegiirL",
+   "date": "2027-02-10",
+   "time": "19:30",
+   "venue": "ROUNDHOUSE, SYDNEY",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/horsegiirl/201944",
+   "image": "https://static.moshtix.com.au/uploads/579d530c-6d6a-467a-8eb0-54268337f550x140x140",
    "source": "Moshtix"
   },
   {
@@ -5385,11 +5355,11 @@ window.EVENT_DATA = {
    "name": "Survive Said The Prophet (jpn) Debut Australian Tour 2027",
    "date": "2027-02-26",
    "time": "19:00",
-   "venue": "Oxford Art Factory, Main Room",
-   "category": "Rock & Indie",
+   "venue": "Oxford Art Factory",
+   "category": "Other Music",
    "url": "https://www.moshtix.com.au/v2/event/survive-said-the-prophet-jpn-debut-australian-tour-2027/200616",
-   "image": "https://static.moshtix.com.au/uploads/22ceb8e0-b588-4811-8151-4433c5b03c28x140x140",
-   "source": "Moshtix"
+   "image": "https://s1.ticketm.net/dam/a/ea2/e2fe4b3b-5e85-43c2-aeca-f2e36771dea2_CUSTOM.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "CLOUDY",
@@ -5400,6 +5370,16 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/cloudy/202510",
    "image": "https://static.moshtix.com.au/uploads/43d51625-9576-4c4b-ae12-28ca79a862e2x140x140",
    "source": "Moshtix"
+  },
+  {
+   "name": "La Boheme",
+   "date": "2027-02-26",
+   "time": "19:30",
+   "venue": "Sydney Opera House- Joan Sutherland Theatre",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/la-boheme-sydney-26-02-2027/event/130065319E863F51",
+   "image": "https://s1.ticketm.net/dam/a/e00/be278740-5cf8-4eb0-be44-c09aa0f3fe00_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "EAT THE BEAT FESTIVAL 2027 | Alex Farell, L.zwo, Negitiv, Omaks, Part Time Killer",
