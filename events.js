@@ -1,5 +1,5 @@
 window.EVENT_DATA = {
- "generated": "2026-12-06T23:44:49.162Z",
+ "generated": "2026-12-08T05:54:05.477Z",
  "shelfOrder": [
   "Rock & Indie",
   "Comedy",
@@ -22,88 +22,18 @@ window.EVENT_DATA = {
  ],
  "events": [
   {
-   "name": "4KINGS DO THE 'BLUES, ROCK, FUNKIN GOODNESS SHOW' on Lvl 1",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/4kings-do-the-blues-rock-funkin-goodness-show-on-lvl-1/201113",
-   "image": "https://static.moshtix.com.au/uploads/16af88eb-7b77-45ac-a242-2b04ad1df0dfx140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "The Joe Cocker Story",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/the-joe-cocker-story/200726",
-   "image": "https://static.moshtix.com.au/uploads/198f3c44-2565-4b52-94a9-d67b39602fb1x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "FORMA pres. Don West & Jordan Rakei - Darling Harbour, Tumbalong Park",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "venue": "Darling Harbour - Tumbalong Park",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/forma-pres-don-west-jordan-rakei-darling-harbour-tumbalong-park/198256",
-   "image": "https://static.moshtix.com.au/uploads/7b0f6f73-1568-423e-a624-b38d7d38c3a1x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "Jordie Lane",
-   "date": "2026-12-06",
-   "time": "17:00",
-   "venue": "The Vanguard",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/jordie-lane/198943",
-   "image": "https://static.moshtix.com.au/uploads/a6d0d2c9-0242-4422-89c7-c48d87508fccx140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "UNCLASSIC w/ Smokey Bubblin' B (UK), MAD.DAY, Lucky Jim",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "venue": "Felons Barrel Room",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/unclassic-w-smokey-bubblin-b-uk-mad-day-lucky-jim/202903",
-   "image": "https://static.moshtix.com.au/uploads/612af8ac-b1aa-4ddc-b5b9-674d54cf7c35x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "THE WALLFLOWERS  30 Years of Bringing Down the Horse + more",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "venue": "Liberty Hall",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/the-wallflowers-30-years-of-bringing-down-the-horse-more/199403",
-   "image": "https://static.moshtix.com.au/uploads/cd2088af-36a8-466f-af79-c0fa52ac1965x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "CANCELLED | Evening Elephants Australian Tour",
-   "date": "2026-12-06",
-   "time": "19:30",
-   "venue": "Oxford Art Factory, Main Room",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/cancelled-evening-elephants-australian-tour/198152",
-   "image": "https://static.moshtix.com.au/uploads/19c00f8e-a15c-42d3-b6b7-697ea43a08bfx140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Wundrful World Of Christmas",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "time": "",
    "venue": "Wundr Store",
    "category": "Other",
-   "url": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-07-12-2026/event/2500651AE1785F29",
+   "url": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-08-12-2026/event/2500651AE1785F2B",
    "image": "https://s1.ticketm.net/dam/a/c35/dd17dc31-4925-40aa-8509-fbb073ae3c35_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
   },
   {
    "name": "Martin Place Christmas tree",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "time": "",
    "venue": "Martin Place",
    "category": "Family",
@@ -113,7 +43,7 @@ window.EVENT_DATA = {
   },
   {
    "name": "Choirs in the City: Martin Place",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "time": "07:00",
    "venue": "Martin Place",
    "category": "Other",
@@ -123,23 +53,13 @@ window.EVENT_DATA = {
   },
   {
    "name": "Sydney Town Hall Christmas lights show",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "time": "09:00",
    "venue": "Sydney Town Hall",
    "category": "Other",
    "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
    "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/12921/images/featured-enihnu.webp",
    "source": "City of Sydney"
-  },
-  {
-   "name": "Wundrful World Of Christmas",
-   "date": "2026-12-08",
-   "time": "",
-   "venue": "Wundr Store",
-   "category": "Other",
-   "url": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-08-12-2026/event/2500651AE1785F2B",
-   "image": "https://s1.ticketm.net/dam/a/c35/dd17dc31-4925-40aa-8509-fbb073ae3c35_ARTIST_PAGE_3_2.jpg",
-   "source": "Ticketmaster"
   },
   {
    "name": "Suki Waterhouse",
@@ -342,6 +262,16 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
+   "name": "The Iconic David Jones Christmas Choir",
+   "date": "2026-12-10",
+   "time": "21:30",
+   "venue": "David Jones - Elizabeth Street",
+   "category": "Family",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/david-jones-christmas-choir",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/15167/images/featured-p7baph.webp",
+   "source": "City of Sydney"
+  },
+  {
    "name": "LUCKY YOU",
    "date": "2026-12-10",
    "time": "22:00",
@@ -382,13 +312,13 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "NKA Recordings Official Release Party w/ Kobie Dee and Tasman Keith",
+   "name": "MARLY FRIDAYS | DEC 11TH",
    "date": "2026-12-11",
    "time": "18:00",
-   "venue": "Waywards Ballroom",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/nka-recordings-official-release-party-w-kobie-dee-and-tasman-keith/200896",
-   "image": "https://static.moshtix.com.au/uploads/074de285-e530-4e1e-91fe-3e95679422ebx140x140",
+   "venue": "Marlborough Hotel",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/marly-fridays-dec-11th/201874",
+   "image": "https://static.moshtix.com.au/uploads/4240a2ac-ff99-4a8a-8994-384c06b91cfdx140x140",
    "source": "Moshtix"
   },
   {
@@ -402,13 +332,13 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "MARLY FRIDAYS | DEC 11TH",
+   "name": "NKA Recordings Official Release Party w/ Kobie Dee and Tasman Keith",
    "date": "2026-12-11",
    "time": "18:00",
-   "venue": "Marlborough Hotel",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/marly-fridays-dec-11th/201874",
-   "image": "https://static.moshtix.com.au/uploads/4240a2ac-ff99-4a8a-8994-384c06b91cfdx140x140",
+   "venue": "Waywards Ballroom",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/nka-recordings-official-release-party-w-kobie-dee-and-tasman-keith/200896",
+   "image": "https://static.moshtix.com.au/uploads/074de285-e530-4e1e-91fe-3e95679422ebx140x140",
    "source": "Moshtix"
   },
   {
@@ -420,6 +350,16 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/shag-rock-three-deep-breaths-tour/200391",
    "image": "https://s1.ticketm.net/dam/c/4f2/0109888a-61b5-4525-8432-b026ef04f4f2_105631_CUSTOM.jpg",
    "source": "Ticketmaster"
+  },
+  {
+   "name": "BOHEMIO! + Los Halcones Dorados",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/bohemio-los-halcones-dorados/200692",
+   "image": "https://static.moshtix.com.au/uploads/fa31d5b6-ee5e-422d-81e1-e05427d1d6b9x140x140",
+   "source": "Moshtix"
   },
   {
    "name": "The Casual Slacks with The Hastings and Semistatic",
@@ -439,16 +379,6 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/entundra-4-mitch-elliott-with-hinano-fujisaki-and-jasper-c-a/202686",
    "image": "https://static.moshtix.com.au/uploads/f096f6d1-d4b2-4fc5-be78-4134b929a75dx140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "BOHEMIO! + Los Halcones Dorados",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/bohemio-los-halcones-dorados/200692",
-   "image": "https://static.moshtix.com.au/uploads/fa31d5b6-ee5e-422d-81e1-e05427d1d6b9x140x140",
    "source": "Moshtix"
   },
   {
@@ -542,16 +472,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "SURGE CTRL",
-   "date": "2026-12-11",
-   "time": "21:00",
-   "venue": "Selina's, Coogee Bay Hotel",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/surge-ctrl/202354",
-   "image": "https://static.moshtix.com.au/uploads/75ee41bb-755f-4a55-b9e1-a86980cf3dbcx140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Albion Fridays ft. RNB Sing Alongs",
    "date": "2026-12-11",
    "time": "21:00",
@@ -628,7 +548,7 @@ window.EVENT_DATA = {
    "venue": "Crown Street between Cleveland and Foveaux streets",
    "category": "Markets & Festivals",
    "url": "https://whatson.cityofsydney.nsw.gov.au/events/surry-hills-christmas-fair",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7213/images/featured-wu9bem.webp",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7213/images/featured-bmywzd.webp",
    "source": "City of Sydney"
   },
   {
@@ -639,6 +559,16 @@ window.EVENT_DATA = {
    "category": "Other",
    "url": "https://whatson.cityofsydney.nsw.gov.au/events/jerome-blaze-seymour-sounds",
    "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/8119/images/featured-ulzh5u.webp",
+   "source": "City of Sydney"
+  },
+  {
+   "name": "Darling Harbour fireworks",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "venue": "Cockle Bay Wharf",
+   "category": "Tours & Walks",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/darling-harbour-fireworks",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/8273/images/featured-2f6xtc.webp",
    "source": "City of Sydney"
   },
   {
@@ -892,16 +822,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Alexandria Christmas Concert",
-   "date": "2026-12-13",
-   "time": "06:30",
-   "venue": "Alexandria Park",
-   "category": "Family",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/alexandria-christmas-concert",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7771/images/featured-fd4n28.webp",
-   "source": "City of Sydney"
-  },
-  {
    "name": "Carl Barron: Just Wondering Why",
    "date": "2026-12-13",
    "time": "17:00",
@@ -932,16 +852,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Flora - This Feeling is a Memory Tour",
-   "date": "2026-12-13",
-   "time": "18:00",
-   "venue": "The Lansdowne Hotel, Sydney",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/flora-this-feeling-is-a-memory-tour/201867",
-   "image": "https://static.moshtix.com.au/uploads/4ae8432e-08bd-4e13-a466-8ed1de8b3aedx140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Mowgli",
    "date": "2026-12-13",
    "time": "19:00",
@@ -969,16 +879,6 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/mark-wilkinson-home-for-christmas-sunday-/201613",
    "image": "https://static.moshtix.com.au/uploads/02a52a62-851b-4994-861f-f6ca44a7ec01x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "Harry All the Time: Harry Styles Unofficial Afterparty - Sydney 2ND NIGHT !!",
-   "date": "2026-12-13",
-   "time": "23:00",
-   "venue": "Tokio Hotel at Home Nightclub",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/harry-all-the-time-harry-styles-unofficial-afterparty-sydney-2nd-night-/201830",
-   "image": "https://static.moshtix.com.au/uploads/0ddead0a-c9eb-4584-8871-4d1242319186x140x140",
    "source": "Moshtix"
   },
   {
@@ -1042,16 +942,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Christmas at Sydney Town Hall",
-   "date": "2026-12-15",
-   "time": "09:00",
-   "venue": "George Street",
-   "category": "Other",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/christmas-at-sydney-town-hall",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7764/images/featured-uc38wm.webp",
-   "source": "City of Sydney"
-  },
-  {
    "name": "Business Casual Does Christmas",
    "date": "2026-12-15",
    "time": "18:00",
@@ -1090,6 +980,16 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/f3miii/199090",
    "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_CUSTOM.jpg",
    "source": "Ticketmaster"
+  },
+  {
+   "name": "Christmas at Sydney Town Hall",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "venue": "Sydney Town Hall, Centennial Hall",
+   "category": "Other",
+   "url": "https://www.moshtix.com.au/v2/event/christmas-at-sydney-town-hall/201477",
+   "image": "https://static.moshtix.com.au/uploads/e059926c-170a-41cb-86cf-aa7151c56e0fx140x140",
+   "source": "Moshtix"
   },
   {
    "name": "Wundrful World Of Christmas",
@@ -1172,16 +1072,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Lvl 1 - LATIN FUSION GROOVE - End of Year Party",
-   "date": "2026-12-17",
-   "time": "19:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/lvl-1-latin-fusion-groove-end-of-year-party/200827",
-   "image": "https://static.moshtix.com.au/uploads/822ed9e9-9def-4a0c-9b76-b40396ce0d56x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "The Greasy Chicken Orchestra with Justine Clarke",
    "date": "2026-12-17",
    "time": "19:00",
@@ -1189,6 +1079,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/the-greasy-chicken-orchestra-with-justine-clarke/196249",
    "image": "https://static.moshtix.com.au/uploads/476b7fe1-6b8b-4815-8a3b-9f2a60dd471cx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Lvl 1 - LATIN FUSION GROOVE - End of Year Party",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/lvl-1-latin-fusion-groove-end-of-year-party/200827",
+   "image": "https://static.moshtix.com.au/uploads/822ed9e9-9def-4a0c-9b76-b40396ce0d56x140x140",
    "source": "Moshtix"
   },
   {
@@ -1512,12 +1412,12 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "BROKE AF EMO NIGHT SYDNEY",
+   "name": "Deftones on Repeat & Emo Vs Clowns",
    "date": "2026-12-19",
    "time": "20:00",
    "venue": "Oxford Art Factory, Gallery Bar",
    "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/broke-af-emo-night-sydney/193858",
+   "url": "https://www.moshtix.com.au/v2/event/deftones-on-repeat-emo-vs-clowns/193858",
    "image": "https://static.moshtix.com.au/uploads/e6ead009-ee47-4971-84cd-5d20938470d1x140x140",
    "source": "Moshtix"
   },
@@ -1688,7 +1588,7 @@ window.EVENT_DATA = {
    "venue": "Lazybones Lounge Restaurant & Bar",
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/eso-eso/203248",
-   "image": "https://static.moshtix.com.au/uploads/79c387cc-6946-4f61-9f2b-5b37bd831c80x140x140",
+   "image": "https://static.moshtix.com.au/uploads/d3f988b9-3fb3-4292-84a1-e3fa0fb74ec8x140x140",
    "source": "Moshtix"
   },
   {
@@ -1730,6 +1630,16 @@ window.EVENT_DATA = {
    "url": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-24-12-2026/event/2500651AE17E5F56",
    "image": "https://s1.ticketm.net/dam/a/c35/dd17dc31-4925-40aa-8509-fbb073ae3c35_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
+  },
+  {
+   "name": "Christmas Eve @ Carmens",
+   "date": "2026-12-24",
+   "time": "19:00",
+   "venue": "Miranda Hotel",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/christmas-eve-carmens/203483",
+   "image": "https://static.moshtix.com.au/uploads/cf128432-bf8d-41a6-97eb-f5ad7506756fx140x140",
+   "source": "Moshtix"
   },
   {
    "name": "🌟24 to 25 Dec - Closed 🎄",
@@ -1968,7 +1878,17 @@ window.EVENT_DATA = {
    "venue": "Felons Barrel Room",
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/tmrw-music-pres-nye-with-judge-jules-uk-/200648",
-   "image": "https://static.moshtix.com.au/uploads/dfeddc37-62aa-4a0d-ba94-6d684685c1c8x140x140",
+   "image": "https://static.moshtix.com.au/uploads/9b5a121e-8fde-4e0e-affc-043409195955x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "NYE 2027 — LIZ VAMARASI (VT1s) LIVE",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "venue": "The Albion Hotel",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/nye-2027-liz-vamarasi-vt1s-live/203460",
+   "image": "https://static.moshtix.com.au/uploads/7082917e-9b48-493f-aa1a-adc48cecd612x140x140",
    "source": "Moshtix"
   },
   {
@@ -1992,13 +1912,13 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "NYE at The Marly - THUR 31ST DEC",
+   "name": "HULA HUT 2027 NYE",
    "date": "2026-12-31",
    "time": "21:00",
-   "venue": "Marlborough Hotel",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/nye-at-the-marly-thur-31st-dec/202347",
-   "image": "https://static.moshtix.com.au/uploads/91d60152-99d4-4f87-be53-43c666a9df4bx140x140",
+   "venue": "Crown Hotel - Parramatta",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/hula-hut-2027-nye/203255",
+   "image": "https://static.moshtix.com.au/uploads/1724adbf-9374-419c-89c2-02e8173d7e1dx140x140",
    "source": "Moshtix"
   },
   {
@@ -2012,13 +1932,13 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "HULA HUT 2027 NYE",
+   "name": "NYE at The Marly - THUR 31ST DEC",
    "date": "2026-12-31",
    "time": "21:00",
-   "venue": "Crown Hotel - Parramatta",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/hula-hut-2027-nye/203255",
-   "image": "https://static.moshtix.com.au/uploads/1724adbf-9374-419c-89c2-02e8173d7e1dx140x140",
+   "venue": "Marlborough Hotel",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/nye-at-the-marly-thur-31st-dec/202347",
+   "image": "https://static.moshtix.com.au/uploads/91d60152-99d4-4f87-be53-43c666a9df4bx140x140",
    "source": "Moshtix"
   },
   {
@@ -2029,6 +1949,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/ivy-thursdays-nye-extravaganza/203323",
    "image": "https://static.moshtix.com.au/uploads/338b702b-d7bf-4984-81fe-d9995412e43cx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Bliss: NYE After Party at Sussudio",
+   "date": "2027-01-01",
+   "time": "00:30",
+   "venue": "Sussudio",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/bliss-nye-after-party-at-sussudio/203515",
+   "image": "https://static.moshtix.com.au/uploads/85e95328-a9b3-4503-968e-1bb360a5330bx140x140",
    "source": "Moshtix"
   },
   {
@@ -2048,7 +1978,7 @@ window.EVENT_DATA = {
    "venue": "Factory Theatre Courtyard",
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/b-a-g-day01/203175",
-   "image": "https://static.moshtix.com.au/uploads/ec31c712-6c7e-4736-8e7f-6e5e062e4532x140x140",
+   "image": "https://static.moshtix.com.au/uploads/80a93bbf-9750-4a43-a106-dfda76ae2fc0x140x140",
    "source": "Moshtix"
   },
   {
@@ -2162,16 +2092,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Emma Zander & David Frank Present: For the Lore",
-   "date": "2027-01-03",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/emma-zander-david-frank-present-for-the-lore/202825",
-   "image": "https://static.moshtix.com.au/uploads/5f08ccd7-b2e3-4a0f-b69e-dfda4e2b05ccx140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Lvl 1 - Chris Endrey + Bec Taylor",
    "date": "2027-01-03",
    "time": "17:00",
@@ -2179,6 +2099,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-chris-endrey-bec-taylor/202806",
    "image": "https://static.moshtix.com.au/uploads/431cd986-4c00-4a01-aa18-2bf6ed227ff7x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Emma Zander & David Frank Present: For the Lore",
+   "date": "2027-01-03",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/emma-zander-david-frank-present-for-the-lore/202825",
+   "image": "https://static.moshtix.com.au/uploads/5f08ccd7-b2e3-4a0f-b69e-dfda4e2b05ccx140x140",
    "source": "Moshtix"
   },
   {
@@ -2302,16 +2232,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "The East Pointers Australian Tour",
-   "date": "2027-01-08",
-   "time": "19:00",
-   "venue": "The Vanguard",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/the-east-pointers-australian-tour/201599",
-   "image": "https://static.moshtix.com.au/uploads/bef26905-ad15-4a59-b918-02fe14f6945ex140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Tina Machine – Bowie at 80",
    "date": "2027-01-08",
    "time": "19:00",
@@ -2322,13 +2242,13 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Willie J's 6V6's - FREE ENTRY",
+   "name": "The East Pointers Australian Tour",
    "date": "2027-01-08",
-   "time": "20:00",
-   "venue": "The Whalers at Mosman Club",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/willie-j-s-6v6-s-free-entry/202977",
-   "image": "https://static.moshtix.com.au/uploads/861130d0-2c8c-481b-8ccf-219d23640451x140x140",
+   "time": "19:00",
+   "venue": "The Vanguard",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/the-east-pointers-australian-tour/201599",
+   "image": "https://static.moshtix.com.au/uploads/bef26905-ad15-4a59-b918-02fe14f6945ex140x140",
    "source": "Moshtix"
   },
   {
@@ -2339,6 +2259,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/polly-mid-air-station-at-oxford-art-factory-free-entry-/203410",
    "image": "https://static.moshtix.com.au/uploads/1bb5b979-1fdb-4ff6-a5c7-e71af5fe727ex140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Willie J's 6V6's - FREE ENTRY",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "venue": "The Whalers at Mosman Club",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/willie-j-s-6v6-s-free-entry/202977",
+   "image": "https://static.moshtix.com.au/uploads/861130d0-2c8c-481b-8ccf-219d23640451x140x140",
    "source": "Moshtix"
   },
   {
@@ -2472,6 +2402,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "House Plant",
+   "date": "2027-01-09",
+   "time": "21:00",
+   "venue": "ivy",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/house-plant/203216",
+   "image": "https://static.moshtix.com.au/uploads/07361216-d320-4075-b2e8-1233079a745dx140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "2000s + 2010s Party - Sydney",
    "date": "2027-01-09",
    "time": "22:00",
@@ -2489,6 +2429,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/joni-mitchell-take-me-as-i-am-rainee-blake-full-band-show/201014",
    "image": "https://static.moshtix.com.au/uploads/80a69ba1-07dc-49d4-9690-70938bbd1758x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Lvl 1 - Almost Strangers",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/lvl-1-almost-strangers/202875",
+   "image": "https://static.moshtix.com.au/uploads/0d2e5310-698b-4851-8987-113d45e1853fx140x140",
    "source": "Moshtix"
   },
   {
@@ -2622,6 +2572,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "We Were There 'Were You?' 2027",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "venue": "The Bridge Hotel",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/we-were-there-were-you-2027/203517",
+   "image": "https://static.moshtix.com.au/uploads/0c3b7b02-1e0b-4965-8c1b-02732b8d169ex140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "Albion Fridays ft. Nino Brown",
    "date": "2027-01-15",
    "time": "21:00",
@@ -2652,16 +2612,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Tilly Fenton - The Serendipity Tour",
-   "date": "2027-01-16",
-   "time": "18:00",
-   "venue": "Metro Social",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/tilly-fenton-the-serendipity-tour/202871",
-   "image": "https://static.moshtix.com.au/uploads/0e076d38-ac8e-4fce-a6b0-980c52edfca4x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "ZEAL.H w/ Sabine Tapia + Ella Haber",
    "date": "2027-01-16",
    "time": "18:00",
@@ -2669,6 +2619,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/zeal-h-w-sabine-tapia-ella-haber/203239",
    "image": "https://static.moshtix.com.au/uploads/5499ae53-7506-4a91-bc57-9df5b13767bdx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Tilly Fenton - The Serendipity Tour",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "venue": "Metro Social",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/tilly-fenton-the-serendipity-tour/202871",
+   "image": "https://static.moshtix.com.au/uploads/0e076d38-ac8e-4fce-a6b0-980c52edfca4x140x140",
    "source": "Moshtix"
   },
   {
@@ -2872,16 +2832,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Bespoke Folk Music is BRINGING THE GOODS!",
-   "date": "2027-01-21",
-   "time": "19:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/bespoke-folk-music-is-bringing-the-goods-/201211",
-   "image": "https://static.moshtix.com.au/uploads/b25c85c6-104a-4229-a4f0-04aa8b47173bx140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Lvl 1 - 5 SIDED CUBE + FLUX STATE+  DINK",
    "date": "2027-01-21",
    "time": "19:00",
@@ -2889,6 +2839,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-5-sided-cube-flux-state-dink/200134",
    "image": "https://static.moshtix.com.au/uploads/703b7818-8691-4248-9736-da2ec8d27557x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Bespoke Folk Music is BRINGING THE GOODS!",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/bespoke-folk-music-is-bringing-the-goods-/201211",
+   "image": "https://static.moshtix.com.au/uploads/b25c85c6-104a-4229-a4f0-04aa8b47173bx140x140",
    "source": "Moshtix"
   },
   {
@@ -3102,16 +3062,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Lvl 1 - Tired AF",
-   "date": "2027-01-24",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/lvl-1-tired-af/201950",
-   "image": "https://static.moshtix.com.au/uploads/792cf3af-ac2f-48bc-ad7c-d5da8ce957a7x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Remembering Whitney",
    "date": "2027-01-24",
    "time": "17:00",
@@ -3119,6 +3069,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/remembering-whitney/198904",
    "image": "https://static.moshtix.com.au/uploads/80bf4e53-64f1-4bff-a65a-8cec122c0d36x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Lvl 1 - Tired AF",
+   "date": "2027-01-24",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/lvl-1-tired-af/201950",
+   "image": "https://static.moshtix.com.au/uploads/792cf3af-ac2f-48bc-ad7c-d5da8ce957a7x140x140",
    "source": "Moshtix"
   },
   {
@@ -3192,16 +3152,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Arsène DeLay & Charlie Wooton",
-   "date": "2027-01-28",
-   "time": "19:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/ars-ne-delay-charlie-wooton/202086",
-   "image": "https://static.moshtix.com.au/uploads/09f769cc-dcaf-4931-9d0c-60775feae151x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Lvl 1 - Imaginary Numbers",
    "date": "2027-01-28",
    "time": "19:00",
@@ -3209,6 +3159,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-imaginary-numbers/201369",
    "image": "https://static.moshtix.com.au/uploads/ad485eeb-20df-43e6-96be-9826a999d012x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Arsène DeLay & Charlie Wooton",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/ars-ne-delay-charlie-wooton/202086",
+   "image": "https://static.moshtix.com.au/uploads/09f769cc-dcaf-4931-9d0c-60775feae151x140x140",
    "source": "Moshtix"
   },
   {
@@ -3878,7 +3838,7 @@ window.EVENT_DATA = {
    "venue": "Metro Theatre",
    "category": "Other Music",
    "url": "https://www.moshtix.com.au/v2/event/teenage-bottlerocket-usa-brendan-kelly-the-lawrence-arms-/198342",
-   "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_ARTIST_PAGE_3_2.jpg",
+   "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_CUSTOM.jpg",
    "source": "Ticketmaster"
   },
   {
@@ -4492,6 +4452,16 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
+   "name": "Jagged Little Pill Show - Alanis Morrissette Tribute",
+   "date": "2027-02-26",
+   "time": "19:30",
+   "venue": "The Bridge Hotel",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/jagged-little-pill-show-alanis-morrissette-tribute/203458",
+   "image": "https://static.moshtix.com.au/uploads/905d9e72-72f4-4346-9311-7982fd6ede5ax140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "EAT THE BEAT FESTIVAL 2027 | Alex Farell, L.zwo, Negitiv, Omaks, Part Time Killer",
    "date": "2027-02-26",
    "time": "20:00",
@@ -4510,6 +4480,16 @@ window.EVENT_DATA = {
    "url": "https://www.ticketmaster.com.au/the-magic-flute-sydney-27-02-2027/event/13006531B1BD59B2",
    "image": "https://s1.ticketm.net/dam/a/4ae/d1c0175e-eb44-4b15-a147-61b5f0f1b4ae_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
+  },
+  {
+   "name": "Rio | Sebastien Leger",
+   "date": "2027-02-27",
+   "time": "14:00",
+   "venue": "ivy",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/rio-sebastien-leger/203467",
+   "image": "https://static.moshtix.com.au/uploads/a79159ea-ab59-4024-8c41-a073278531d0x140x140",
+   "source": "Moshtix"
   },
   {
    "name": "Somewhere Else: Bradley Zero (All Day Long)",
@@ -4609,6 +4589,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/president/199363",
    "image": "https://static.moshtix.com.au/uploads/ef18b18f-fdd8-4f71-bb8d-438449c639f9x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Surely Shirley",
+   "date": "2027-02-27",
+   "time": "19:00",
+   "venue": "The Vanguard",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/surely-shirley/203464",
+   "image": "https://static.moshtix.com.au/uploads/2f57cf24-7b8e-49d3-8f0a-4fc5d47461d6x140x140",
    "source": "Moshtix"
   },
   {
@@ -4969,6 +4959,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/loose-ends-mardi-gras-party/203408",
    "image": "https://static.moshtix.com.au/uploads/4cd026e0-ec44-43a7-9c7d-e23f370d5c36x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "DOVE ELLIS",
+   "date": "2027-03-08",
+   "time": "19:30",
+   "venue": "Oxford Art Factory, Whole Venue",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/dove-ellis/202600",
+   "image": "https://static.moshtix.com.au/uploads/0cb6d304-813f-4225-bfff-cb6122878570x140x140",
    "source": "Moshtix"
   }
  ]
