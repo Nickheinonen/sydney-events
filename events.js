@@ -1,5 +1,5 @@
 window.EVENT_DATA = {
- "generated": "2026-12-08T05:54:05.477Z",
+ "generated": "2026-12-09T03:01:50.629Z",
  "shelfOrder": [
   "Rock & Indie",
   "Comedy",
@@ -23,96 +23,6 @@ window.EVENT_DATA = {
  "events": [
   {
    "name": "Wundrful World Of Christmas",
-   "date": "2026-12-08",
-   "time": "",
-   "venue": "Wundr Store",
-   "category": "Other",
-   "url": "https://www.ticketmaster.com.au/wundrful-world-of-christmas-sydney-08-12-2026/event/2500651AE1785F2B",
-   "image": "https://s1.ticketm.net/dam/a/c35/dd17dc31-4925-40aa-8509-fbb073ae3c35_ARTIST_PAGE_3_2.jpg",
-   "source": "Ticketmaster"
-  },
-  {
-   "name": "Martin Place Christmas tree",
-   "date": "2026-12-08",
-   "time": "",
-   "venue": "Martin Place",
-   "category": "Family",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7399/images/featured-whvhhh.webp",
-   "source": "City of Sydney"
-  },
-  {
-   "name": "Choirs in the City: Martin Place",
-   "date": "2026-12-08",
-   "time": "07:00",
-   "venue": "Martin Place",
-   "category": "Other",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/choirs-in-the-city-martin-place",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/6681/images/featured-gtay5h.webp",
-   "source": "City of Sydney"
-  },
-  {
-   "name": "Sydney Town Hall Christmas lights show",
-   "date": "2026-12-08",
-   "time": "09:00",
-   "venue": "Sydney Town Hall",
-   "category": "Other",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/12921/images/featured-enihnu.webp",
-   "source": "City of Sydney"
-  },
-  {
-   "name": "Suki Waterhouse",
-   "date": "2026-12-08",
-   "time": "18:00",
-   "venue": "Sydney Opera House - Forecourt",
-   "category": "Other Music",
-   "url": "https://www.ticketmaster.com.au/suki-waterhouse-sydney-08-12-2026/event/13006531E63291B6",
-   "image": "https://s1.ticketm.net/dam/a/68c/f6c9d684-88e0-49fd-978d-7410c328068c_CUSTOM.jpg",
-   "source": "Ticketmaster"
-  },
-  {
-   "name": "The Tuesday Night Jazz Orchestra - 8 Dec",
-   "date": "2026-12-08",
-   "time": "18:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/the-tuesday-night-jazz-orchestra-8-dec/197222",
-   "image": "https://static.moshtix.com.au/uploads/564ab28f-2572-4914-9b75-7f6fccdf2c01x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "LOCKED SHUT (USA) with special guests",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "venue": "Lansdowne Hotel",
-   "category": "Other Music",
-   "url": "https://www.moshtix.com.au/v2/event/locked-shut-usa-with-special-guests/199916",
-   "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_CUSTOM.jpg",
-   "source": "Ticketmaster"
-  },
-  {
-   "name": "MINISTRY 'Farewell Australia'",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "venue": "Liberty Hall",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/ministry-farewell-australia-/199909",
-   "image": "https://static.moshtix.com.au/uploads/1fffb78e-c9ca-4b51-a2a5-82f437b3e053x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "The Entertainment Quarter Markets (EQ Markets)",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "venue": "The Entertainment Quarter",
-   "category": "Markets & Festivals",
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/eq-markets-every-wed-and-sat-at-the-entertainment-quarter",
-   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/4129/images/featured-kp4wxt.webp",
-   "source": "City of Sydney"
-  },
-  {
-   "name": "Wundrful World Of Christmas",
    "date": "2026-12-09",
    "time": "",
    "venue": "Wundr Store",
@@ -122,6 +32,16 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
+   "name": "Martin Place Christmas tree",
+   "date": "2026-12-09",
+   "time": "",
+   "venue": "Martin Place",
+   "category": "Family",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-tree",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/7399/images/featured-whvhhh.webp",
+   "source": "City of Sydney"
+  },
+  {
    "name": "Martin Place Christmas Markets",
    "date": "2026-12-09",
    "time": "00:00",
@@ -129,6 +49,26 @@ window.EVENT_DATA = {
    "category": "Markets & Festivals",
    "url": "https://whatson.cityofsydney.nsw.gov.au/events/martin-place-christmas-markets",
    "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/6425/images/featured-n7zdo6.webp",
+   "source": "City of Sydney"
+  },
+  {
+   "name": "Choirs in the City: Martin Place",
+   "date": "2026-12-09",
+   "time": "07:00",
+   "venue": "Martin Place",
+   "category": "Other",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/choirs-in-the-city-martin-place",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/6681/images/featured-gtay5h.webp",
+   "source": "City of Sydney"
+  },
+  {
+   "name": "Sydney Town Hall Christmas lights show",
+   "date": "2026-12-09",
+   "time": "09:00",
+   "venue": "Sydney Town Hall",
+   "category": "Other",
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-christmas-lights-show",
+   "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/12921/images/featured-enihnu.webp",
    "source": "City of Sydney"
   },
   {
@@ -422,16 +362,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Beresford Fridays",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "venue": "The Beresford",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/beresford-fridays/203164",
-   "image": "https://static.moshtix.com.au/uploads/45e8c86e-38d3-42a2-9625-b12450d96ce3x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "CB Ghost All Good Things Take Time Tour",
    "date": "2026-12-11",
    "time": "20:00",
@@ -439,6 +369,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/cb-ghost-all-good-things-take-time-tour/202039",
    "image": "https://static.moshtix.com.au/uploads/f23cf0df-20b8-484a-bae0-68a6728d8651x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Beresford Fridays",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "venue": "The Beresford",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/beresford-fridays/203164",
+   "image": "https://static.moshtix.com.au/uploads/45e8c86e-38d3-42a2-9625-b12450d96ce3x140x140",
    "source": "Moshtix"
   },
   {
@@ -1222,6 +1162,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "The Otherwise Men 'COMPASS' Single Launch",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "venue": "Elton chong",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/the-otherwise-men-compass-single-launch/203566",
+   "image": "https://static.moshtix.com.au/uploads/d239c20f-925e-482d-a727-fe1fb3b21fd5x140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "Chinese Laundry Invites FUGITIVE TAKEOVER + MORE TBA",
    "date": "2026-12-18",
    "time": "21:00",
@@ -1242,16 +1192,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Albion Fridays ft. Boycey",
-   "date": "2026-12-18",
-   "time": "21:00",
-   "venue": "The Albion Hotel",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/albion-fridays-ft-boycey/202343",
-   "image": "https://static.moshtix.com.au/uploads/bbe2b1df-018c-4d3e-8519-e1a440113adex140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Club Glee: Appreciation Party - Sydney",
    "date": "2026-12-18",
    "time": "21:00",
@@ -1259,6 +1199,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/club-glee-appreciation-party-sydney/202061",
    "image": "https://static.moshtix.com.au/uploads/36649ef5-fba1-4319-8d0c-ffb7cc17f4b6x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Albion Fridays ft. Boycey",
+   "date": "2026-12-18",
+   "time": "21:00",
+   "venue": "The Albion Hotel",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/albion-fridays-ft-boycey/202343",
+   "image": "https://static.moshtix.com.au/uploads/bbe2b1df-018c-4d3e-8519-e1a440113adex140x140",
    "source": "Moshtix"
   },
   {
@@ -1499,6 +1449,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/freeform-open-air-marcellus-pittman-james-d-train-williams-live-dj-jnett-mimi-j-b2b-benny-chiu/202533",
    "image": "https://static.moshtix.com.au/uploads/2fc037c7-2b49-45d6-ab0a-242fe4c91485x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "CHONGMAS: STOCKADE, Jinjo, Face The Martyr + MORRIS",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "venue": "Elton chong",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/chongmas-stockade-jinjo-face-the-martyr-morris/203455",
+   "image": "https://static.moshtix.com.au/uploads/a78107ed-788b-4baa-bc9b-4ee758ae1a89x140x140",
    "source": "Moshtix"
   },
   {
@@ -1872,6 +1832,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "The Last Dance NYE ft Dusky & Friends",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "venue": "Selina's @ Coogee Bay Hotel",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/the-last-dance-nye-ft-dusky-friends/196998",
+   "image": "https://static.moshtix.com.au/uploads/c4e7a43e-b51b-44e0-9c2f-978f10624344x140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "TMRW MUSIC pres. NYE with JUDGE JULES (UK)",
    "date": "2026-12-31",
    "time": "20:00",
@@ -1892,16 +1862,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "The Last Dance NYE ft Dusky & Friends",
-   "date": "2026-12-31",
-   "time": "20:00",
-   "venue": "Selina's, Coogee Bay Hotel",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/the-last-dance-nye-ft-dusky-friends/196998",
-   "image": "https://static.moshtix.com.au/uploads/c4e7a43e-b51b-44e0-9c2f-978f10624344x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "JOY ORBISON - NYE - SYDNEY",
    "date": "2026-12-31",
    "time": "20:00",
@@ -1909,26 +1869,6 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/joy-orbison-nye-sydney/200212",
    "image": "https://static.moshtix.com.au/uploads/78c24581-919d-4ba2-b455-22a68d25c910x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "HULA HUT 2027 NYE",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "venue": "Crown Hotel - Parramatta",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/hula-hut-2027-nye/203255",
-   "image": "https://static.moshtix.com.au/uploads/1724adbf-9374-419c-89c2-02e8173d7e1dx140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "Afrojamz: Good Times Gathering — Sydney Edition (( New Years Eve )) Thur, Dec 31st",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "venue": "Liberty Hall",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/afrojamz-good-times-gathering-sydney-edition-new-years-eve-thur-dec-31st/202582",
-   "image": "https://static.moshtix.com.au/uploads/f1e0a1f4-5d7b-4cfb-92d8-54b32626ff0cx140x140",
    "source": "Moshtix"
   },
   {
@@ -1942,10 +1882,30 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "Afrojamz: Good Times Gathering — Sydney Edition (( New Years Eve )) Thur, Dec 31st",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "venue": "Liberty Hall",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/afrojamz-good-times-gathering-sydney-edition-new-years-eve-thur-dec-31st/202582",
+   "image": "https://static.moshtix.com.au/uploads/f1e0a1f4-5d7b-4cfb-92d8-54b32626ff0cx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "HULA HUT 2027 NYE",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "venue": "Crown Hotel - Parramatta",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/hula-hut-2027-nye/203255",
+   "image": "https://static.moshtix.com.au/uploads/1724adbf-9374-419c-89c2-02e8173d7e1dx140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "ivy Thursdays NYE Extravaganza",
    "date": "2026-12-31",
    "time": "22:00",
-   "venue": "ivy Courtyard",
+   "venue": "ivy",
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/ivy-thursdays-nye-extravaganza/203323",
    "image": "https://static.moshtix.com.au/uploads/338b702b-d7bf-4984-81fe-d9995412e43cx140x140",
@@ -2172,6 +2132,16 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-06",
+   "time": "18:00",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-06-01-2027/event/1300655BEC4AA438",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "Palace of Dreams Guided Tours",
    "date": "2027-01-07",
    "time": "10:00",
@@ -2179,6 +2149,16 @@ window.EVENT_DATA = {
    "category": "Other",
    "url": "https://www.ticketmaster.com.au/palace-of-dreams-guided-tours-sydney-07-01-2027/event/13006563976871AF",
    "image": "https://s1.ticketm.net/dam/a/307/dce16144-d2ed-4689-a744-2838889a1307_1536371_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-07",
+   "time": "10:30",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-07-01-2027/event/1300655C897034B4",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
   },
   {
@@ -2229,6 +2209,16 @@ window.EVENT_DATA = {
    "category": "Other",
    "url": "https://www.ticketmaster.com.au/palace-of-dreams-guided-tours-sydney-08-01-2027/event/13006563976971B3",
    "image": "https://s1.ticketm.net/dam/a/307/dce16144-d2ed-4689-a744-2838889a1307_1536371_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-08",
+   "time": "10:30",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-08-01-2027/event/1300655C8B30374D",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
   },
   {
@@ -2310,6 +2300,16 @@ window.EVENT_DATA = {
    "url": "https://whatson.cityofsydney.nsw.gov.au/events/hooks-neverland",
    "image": "https://whatson.cityofsydney.nsw.gov.au/api/v1/events/events/6381/images/featured-5dq7rx.webp",
    "source": "City of Sydney"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-09",
+   "time": "10:30",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-09-01-2027/event/1300655C8CB038FE",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "SUMMER DANCE X RINSE. FM FT JME, YUNG SINGH, MIA KODEN + MORE | NOW AT SAYWELL ST IN MARRICKVILLE",
@@ -2402,13 +2402,13 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "House Plant",
+   "name": "The Garden",
    "date": "2027-01-09",
    "time": "21:00",
    "venue": "ivy",
    "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/house-plant/203216",
-   "image": "https://static.moshtix.com.au/uploads/07361216-d320-4075-b2e8-1233079a745dx140x140",
+   "url": "https://www.moshtix.com.au/v2/event/the-garden/203216",
+   "image": "https://static.moshtix.com.au/uploads/cab78145-ef8f-496a-8678-7c00b8bf1ffcx140x140",
    "source": "Moshtix"
   },
   {
@@ -2420,6 +2420,16 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/2000s-2010s-party-sydney/202867",
    "image": "https://static.moshtix.com.au/uploads/c0eed110-e6bf-4f28-88d7-557aee41eadcx140x140",
    "source": "Moshtix"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-10",
+   "time": "11:00",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-10-01-2027/event/1300655C8CD43929",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "Joni Mitchell: Take Me As I Am + Rainee Blake Full Band Show",
@@ -2462,6 +2472,16 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-13",
+   "time": "18:00",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-13-01-2027/event/1300655C89DB352E",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "The Magic Flute",
    "date": "2027-01-13",
    "time": "19:30",
@@ -2469,6 +2489,16 @@ window.EVENT_DATA = {
    "category": "Stage & Screen",
    "url": "https://www.ticketmaster.com.au/the-magic-flute-sydney-13-01-2027/event/13006530C7D89591",
    "image": "https://s1.ticketm.net/dam/a/4ae/d1c0175e-eb44-4b15-a147-61b5f0f1b4ae_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-14",
+   "time": "10:30",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-14-01-2027/event/1300655C89F63558",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
   },
   {
@@ -2520,6 +2550,16 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/start-making-sense-talking-heads-tribute-usa-/198450",
    "image": "https://static.moshtix.com.au/uploads/9ace2d10-c8c2-4e3f-8a52-48d39a4acef7x140x140",
    "source": "Moshtix"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-15",
+   "time": "10:30",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-15-01-2027/event/1300655C8D023952",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "Matt Mathews: Not What I Ordered World Tour",
@@ -2590,6 +2630,16 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/albion-fridays-ft-nino-brown/202850",
    "image": "https://static.moshtix.com.au/uploads/22b5a5b3-aad4-4a64-85a5-04f6c9c4542ex140x140",
    "source": "Moshtix"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-16",
+   "time": "10:30",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-16-01-2027/event/1300655C8D323975",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "The Magic Flute",
@@ -2722,6 +2772,16 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-17",
+   "time": "11:00",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-17-01-2027/event/1300655C8D593995",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "Somewhere Else: Not Without Friends (All Day Long) - Second Show",
    "date": "2027-01-17",
    "time": "15:00",
@@ -2742,16 +2802,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Stefan Hauk - Arrival Tour w/ special guests Rippled Sun",
-   "date": "2027-01-17",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/stefan-hauk-arrival-tour-w-special-guests-rippled-sun/202219",
-   "image": "https://static.moshtix.com.au/uploads/8bacfa30-4f9d-4967-bd5a-8a317fc3c294x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Lvl 1 - Dominate Me Songs of Tom Smith Sexy Summer Spree",
    "date": "2027-01-17",
    "time": "17:00",
@@ -2759,6 +2809,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-dominate-me-songs-of-tom-smith-sexy-summer-spree/201653",
    "image": "https://static.moshtix.com.au/uploads/5c77de81-cef8-4908-9883-19ae73f9aceex140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Stefan Hauk - Arrival Tour w/ special guests Rippled Sun",
+   "date": "2027-01-17",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/stefan-hauk-arrival-tour-w-special-guests-rippled-sun/202219",
+   "image": "https://static.moshtix.com.au/uploads/8bacfa30-4f9d-4967-bd5a-8a317fc3c294x140x140",
    "source": "Moshtix"
   },
   {
@@ -2792,6 +2852,16 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-20",
+   "time": "18:00",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-20-01-2027/event/1300655C8A5235EF",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "La Boheme",
    "date": "2027-01-20",
    "time": "19:30",
@@ -2810,6 +2880,16 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/honestav-sweet-american-boy-tour/196689",
    "image": "https://static.moshtix.com.au/uploads/b9bd7e36-586a-4d2c-b93e-bc8e44838254x140x140",
    "source": "Moshtix"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-21",
+   "time": "10:30",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-21-01-2027/event/1300655C8A763637",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "FLAMINGO PIER (LIVE). WOVEN TOGETHER ALBUM RELEASE TOUR.",
@@ -2832,16 +2912,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Lvl 1 - 5 SIDED CUBE + FLUX STATE+  DINK",
-   "date": "2027-01-21",
-   "time": "19:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/lvl-1-5-sided-cube-flux-state-dink/200134",
-   "image": "https://static.moshtix.com.au/uploads/703b7818-8691-4248-9736-da2ec8d27557x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Bespoke Folk Music is BRINGING THE GOODS!",
    "date": "2027-01-21",
    "time": "19:00",
@@ -2849,6 +2919,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/bespoke-folk-music-is-bringing-the-goods-/201211",
    "image": "https://static.moshtix.com.au/uploads/b25c85c6-104a-4229-a4f0-04aa8b47173bx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Lvl 1 - 5 SIDED CUBE + FLUX STATE+  DINK",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/lvl-1-5-sided-cube-flux-state-dink/200134",
+   "image": "https://static.moshtix.com.au/uploads/703b7818-8691-4248-9736-da2ec8d27557x140x140",
    "source": "Moshtix"
   },
   {
@@ -2869,6 +2949,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/ogre-you-asshole/202635",
    "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_CUSTOM.jpg",
+   "source": "Ticketmaster"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-22",
+   "time": "10:30",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-22-01-2027/event/1300655C8D913A2F",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
   },
   {
@@ -2959,6 +3049,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/daniel-allan-australian-tour-2027/200082",
    "image": "https://s1.ticketm.net/dam/a/0b9/b2c41906-cc37-44c6-9b88-a647a09f10b9_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
+   "name": "The Wind in the Willows",
+   "date": "2027-01-23",
+   "time": "10:30",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-23-01-2027/event/1300655C8DF03A88",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
   },
   {
@@ -3062,14 +3162,14 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Remembering Whitney",
+   "name": "The Wind in the Willows",
    "date": "2027-01-24",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/remembering-whitney/198904",
-   "image": "https://static.moshtix.com.au/uploads/80bf4e53-64f1-4bff-a65a-8cec122c0d36x140x140",
-   "source": "Moshtix"
+   "time": "11:00",
+   "venue": "Royal Botanic Garden Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-wind-in-the-willows-sydney-24-01-2027/event/1300655C8E053AB0",
+   "image": "https://s1.ticketm.net/dam/a/b82/6071d850-93b6-4db9-886b-645622925b82_1829711_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "Lvl 1 - Tired AF",
@@ -3079,6 +3179,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-tired-af/201950",
    "image": "https://static.moshtix.com.au/uploads/792cf3af-ac2f-48bc-ad7c-d5da8ce957a7x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Remembering Whitney",
+   "date": "2027-01-24",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/remembering-whitney/198904",
+   "image": "https://static.moshtix.com.au/uploads/80bf4e53-64f1-4bff-a65a-8cec122c0d36x140x140",
    "source": "Moshtix"
   },
   {
@@ -3319,6 +3429,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/rupaul-dj-set-/202725",
    "image": "https://static.moshtix.com.au/uploads/c2145a16-2c45-4dd5-bc3b-ab13f3197c27x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "The Party Boys \"Salute The Tatts\"",
+   "date": "2027-01-30",
+   "time": "17:00",
+   "venue": "The Bridge Hotel",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/the-party-boys-salute-the-tatts-/203572",
+   "image": "https://static.moshtix.com.au/uploads/b2683e74-47f5-4359-8127-8c9fb496757fx140x140",
    "source": "Moshtix"
   },
   {
@@ -4962,14 +5082,34 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "The Magic Flute",
+   "date": "2027-03-08",
+   "time": "19:30",
+   "venue": "Sydney Opera House- Joan Sutherland Theatre",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/the-magic-flute-sydney-08-03-2027/event/13006531B1BF5A4A",
+   "image": "https://s1.ticketm.net/dam/a/4ae/d1c0175e-eb44-4b15-a147-61b5f0f1b4ae_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
+   "name": "Jameela Jamil",
+   "date": "2027-03-08",
+   "time": "19:30",
+   "venue": "State Theatre, Sydney",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/jameela-jamil-sydney-08-03-2027/event/130065698F2A4BEA",
+   "image": "https://s1.ticketm.net/dam/a/b92/b4d4f39f-62cd-48fc-ac7d-506f0f2e1b92_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "DOVE ELLIS",
    "date": "2027-03-08",
    "time": "19:30",
-   "venue": "Oxford Art Factory, Whole Venue",
-   "category": "Rock & Indie",
+   "venue": "Oxford Art Factory",
+   "category": "Other Music",
    "url": "https://www.moshtix.com.au/v2/event/dove-ellis/202600",
-   "image": "https://static.moshtix.com.au/uploads/0cb6d304-813f-4225-bfff-cb6122878570x140x140",
-   "source": "Moshtix"
+   "image": "https://s1.ticketm.net/dam/a/cb5/8e18e46f-cefb-43ba-80f0-c3f7cdeffcb5_CUSTOM.jpg",
+   "source": "Ticketmaster"
   }
  ]
 };
