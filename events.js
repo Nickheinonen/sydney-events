@@ -1,5 +1,5 @@
 window.EVENT_DATA = {
- "generated": "2026-12-27T21:40:58.943Z",
+ "generated": "2026-12-29T01:21:57.042Z",
  "shelfOrder": [
   "Rock & Indie",
   "Comedy",
@@ -21,36 +21,6 @@ window.EVENT_DATA = {
   "Other"
  ],
  "events": [
-  {
-   "name": "Technotronic Ft. Eric Martin (DJ Set) | Manly",
-   "date": "2026-12-27",
-   "time": "14:00",
-   "venue": "Hotel Steyne",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/technotronic-ft-eric-martin-dj-set-manly/203303",
-   "image": "https://static.moshtix.com.au/uploads/c96bd307-7f15-493a-bedd-e6ed81e00d49x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "Back to Back",
-   "date": "2026-12-27",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/back-to-back/199222",
-   "image": "https://static.moshtix.com.au/uploads/692eb68f-3860-498e-bbe5-565213d94b11x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "2026/27 A-League Sydney FC v Macarthur FC",
-   "date": "2026-12-28",
-   "time": "19:00",
-   "venue": "Allianz Stadium",
-   "category": "Sport",
-   "url": "https://www.ticketmaster.com.au/202627-aleague-sydney-fc-v-macarthur-sydney-28-12-2026/event/250064FFC7409309",
-   "image": "https://s1.ticketm.net/dam/e/241/1c930517-52b1-415e-a34b-9fc841598241_ARTIST_PAGE_3_2.jpg",
-   "source": "Ticketmaster"
-  },
   {
    "name": "A Night of Mercy – Acoustic Show featuring Mercy Barden + Indra + Monique Adelle",
    "date": "2026-12-29",
@@ -472,16 +442,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "The Broken Hearts Brigade  + Trappist Afterland  + Emma Zander & David Frank Present: For the Lore",
-   "date": "2027-01-03",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/the-broken-hearts-brigade-trappist-afterland-emma-zander-david-frank-present-for-the-lore/202825",
-   "image": "https://static.moshtix.com.au/uploads/217f2ae3-2c12-49ec-a376-1f491dc6ebbdx140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Lvl 1 - Chris Endrey + Bec Taylor",
    "date": "2027-01-03",
    "time": "17:00",
@@ -489,6 +449,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-chris-endrey-bec-taylor/202806",
    "image": "https://static.moshtix.com.au/uploads/431cd986-4c00-4a01-aa18-2bf6ed227ff7x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "The Broken Hearts Brigade  + Trappist Afterland  + Emma Zander & David Frank Present: For the Lore",
+   "date": "2027-01-03",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/the-broken-hearts-brigade-trappist-afterland-emma-zander-david-frank-present-for-the-lore/202825",
+   "image": "https://static.moshtix.com.au/uploads/217f2ae3-2c12-49ec-a376-1f491dc6ebbdx140x140",
    "source": "Moshtix"
   },
   {
@@ -542,6 +512,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "TBA - WED 6 JAN on Level 1",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/tba-wed-6-jan-on-level-1/204038",
+   "image": "https://static.moshtix.com.au/uploads/5a22e319-2210-4a7f-894d-840af513fda0x140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "The Wind in the Willows",
    "date": "2027-01-07",
    "time": "10:30",
@@ -552,16 +532,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Lvl 1 - KALIOPI & THE BLUES MESSENGERS + MITCH BROADHEAD",
-   "date": "2027-01-07",
-   "time": "19:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/lvl-1-kaliopi-the-blues-messengers-mitch-broadhead/201326",
-   "image": "https://static.moshtix.com.au/uploads/642be9ae-e3b4-443f-8700-71b32304a5dfx140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Telegraph Road – The Dire Straits Legacy",
    "date": "2027-01-07",
    "time": "19:00",
@@ -569,6 +539,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/telegraph-road-the-dire-straits-legacy/199389",
    "image": "https://static.moshtix.com.au/uploads/7ae9a361-3208-4c50-9c8f-a3d7baba9d5cx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Lvl 1 - KALIOPI & THE BLUES MESSENGERS + MITCH BROADHEAD",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/lvl-1-kaliopi-the-blues-messengers-mitch-broadhead/201326",
+   "image": "https://static.moshtix.com.au/uploads/642be9ae-e3b4-443f-8700-71b32304a5dfx140x140",
    "source": "Moshtix"
   },
   {
@@ -689,16 +669,6 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/polly-mid-air-station-at-oxford-art-factory-free-entry-/203410",
    "image": "https://static.moshtix.com.au/uploads/1bb5b979-1fdb-4ff6-a5c7-e71af5fe727ex140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "AFTER DARK W/ KORDEROY + BETWEEN TWO + SIMON HODGES AND THE DEPARTMENT",
-   "date": "2027-01-08",
-   "time": "20:00",
-   "venue": "The Lansdowne Hotel, Sydney",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/after-dark-w-korderoy-between-two-simon-hodges-and-the-department/203358",
-   "image": "https://static.moshtix.com.au/uploads/a1c8c2b3-bbde-4185-a7ea-d0d2ccbace5bx140x140",
    "source": "Moshtix"
   },
   {
@@ -862,6 +832,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "Chinese Laundry | SATURDAY 09 JAN 2027",
+   "date": "2027-01-09",
+   "time": "21:00",
+   "venue": "Chinese Laundry",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-09-jan-2027/204025",
+   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "Soichi Terada [JP/LIVE] and System Olympia [UK/LIVE]",
    "date": "2027-01-09",
    "time": "21:00",
@@ -892,6 +872,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "2000s + 2010s Party - Sydney",
+   "date": "2027-01-09",
+   "time": "22:00",
+   "venue": "The Imperial Erskineville",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/2000s-2010s-party-sydney/202867",
+   "image": "https://static.moshtix.com.au/uploads/c0eed110-e6bf-4f28-88d7-557aee41eadcx140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "★ S.A.S.H Sydney x Beeyou ★ Laidlaw + more ★ Saturday 9th January  ★",
    "date": "2027-01-09",
    "time": "22:00",
@@ -909,16 +899,6 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/last-words-free-entry-dj-s-sydney-emo-night/203688",
    "image": "https://static.moshtix.com.au/uploads/353c5e73-6d5e-416d-a9c8-75f9e7cf81e7x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "2000s + 2010s Party - Sydney",
-   "date": "2027-01-09",
-   "time": "22:00",
-   "venue": "The Imperial Erskineville",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/2000s-2010s-party-sydney/202867",
-   "image": "https://static.moshtix.com.au/uploads/c0eed110-e6bf-4f28-88d7-557aee41eadcx140x140",
    "source": "Moshtix"
   },
   {
@@ -942,16 +922,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Lvl 1 - Almost Strangers",
-   "date": "2027-01-10",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/lvl-1-almost-strangers/202875",
-   "image": "https://static.moshtix.com.au/uploads/0d2e5310-698b-4851-8987-113d45e1853fx140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Joni Mitchell: Take Me As I Am + Rainee Blake Full Band Show",
    "date": "2027-01-10",
    "time": "17:00",
@@ -959,6 +929,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/joni-mitchell-take-me-as-i-am-rainee-blake-full-band-show/201014",
    "image": "https://static.moshtix.com.au/uploads/80a69ba1-07dc-49d4-9690-70938bbd1758x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Lvl 1 - Almost Strangers",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/lvl-1-almost-strangers/202875",
+   "image": "https://static.moshtix.com.au/uploads/0d2e5310-698b-4851-8987-113d45e1853fx140x140",
    "source": "Moshtix"
   },
   {
@@ -1222,6 +1202,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "Chinese Laundry | FRIDAY 15 JAN 2027",
+   "date": "2027-01-15",
+   "time": "21:00",
+   "venue": "Chinese Laundry",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-friday-15-jan-2027/204031",
+   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "Albion Fridays ft. Nino Brown",
    "date": "2027-01-15",
    "time": "21:00",
@@ -1372,6 +1362,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "Chinese Laundry | SATURDAY 16 JAN 2027 ",
+   "date": "2027-01-16",
+   "time": "21:00",
+   "venue": "Chinese Laundry",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-16-jan-2027/204033",
+   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "South Saturdays | Hotel Steyne, Manly | Sat 16 Jan",
    "date": "2027-01-16",
    "time": "21:00",
@@ -1412,16 +1412,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Last Words | Free Entry DJ's | Sydney Emo Night",
-   "date": "2027-01-16",
-   "time": "22:00",
-   "venue": "Bootleggers",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/last-words-free-entry-dj-s-sydney-emo-night/203689",
-   "image": "https://static.moshtix.com.au/uploads/353c5e73-6d5e-416d-a9c8-75f9e7cf81e7x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "IT SOUNDS LIKE - Sydney",
    "date": "2027-01-16",
    "time": "22:00",
@@ -1429,6 +1419,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/it-sounds-like-sydney/203796",
    "image": "https://static.moshtix.com.au/uploads/96d188a9-5e3d-4400-a987-a6d3dc59a2ccx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Last Words | Free Entry DJ's | Sydney Emo Night",
+   "date": "2027-01-16",
+   "time": "22:00",
+   "venue": "Bootleggers",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/last-words-free-entry-dj-s-sydney-emo-night/203689",
+   "image": "https://static.moshtix.com.au/uploads/353c5e73-6d5e-416d-a9c8-75f9e7cf81e7x140x140",
    "source": "Moshtix"
   },
   {
@@ -1472,16 +1472,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Stefan Hauk - Arrival Tour w/ special guests Rippled Sun",
-   "date": "2027-01-17",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/stefan-hauk-arrival-tour-w-special-guests-rippled-sun/202219",
-   "image": "https://static.moshtix.com.au/uploads/8bacfa30-4f9d-4967-bd5a-8a317fc3c294x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Lvl 1 - Dominate Me Songs of Tom Smith Sexy Summer Spree",
    "date": "2027-01-17",
    "time": "17:00",
@@ -1489,6 +1479,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-dominate-me-songs-of-tom-smith-sexy-summer-spree/201653",
    "image": "https://static.moshtix.com.au/uploads/5c77de81-cef8-4908-9883-19ae73f9aceex140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Stefan Hauk - Arrival Tour w/ special guests Rippled Sun",
+   "date": "2027-01-17",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/stefan-hauk-arrival-tour-w-special-guests-rippled-sun/202219",
+   "image": "https://static.moshtix.com.au/uploads/8bacfa30-4f9d-4967-bd5a-8a317fc3c294x140x140",
    "source": "Moshtix"
   },
   {
@@ -1812,6 +1812,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "Chinese Laundry | FRIDAY 22 JAN 2027",
+   "date": "2027-01-22",
+   "time": "21:00",
+   "venue": "Chinese Laundry",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-friday-22-jan-2027/204032",
+   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "Albion Fridays ft. Hawaiian Theme Night",
    "date": "2027-01-22",
    "time": "21:00",
@@ -1982,6 +1992,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "Chinese Laundry | SATURDAY 23 JAN 2027",
+   "date": "2027-01-23",
+   "time": "21:00",
+   "venue": "Chinese Laundry",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-23-jan-2027/204034",
+   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
+   "source": "Ticketmaster"
+  },
+  {
    "name": "South Saturdays | Hotel Steyne, Manly | Sat 23 Jan",
    "date": "2027-01-23",
    "time": "21:00",
@@ -1989,6 +2009,16 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/south-saturdays-hotel-steyne-manly-sat-23-jan/203678",
    "image": "https://static.moshtix.com.au/uploads/c3faa6fd-9d5d-45c3-8411-2115cf2c2d82x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Nowhere To Wear It Party - Sydney",
+   "date": "2027-01-23",
+   "time": "22:00",
+   "venue": "The Imperial Erskineville",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/nowhere-to-wear-it-party-sydney/202963",
+   "image": "https://static.moshtix.com.au/uploads/cea83ff0-bfa7-4960-8c16-1b533c9e1804x140x140",
    "source": "Moshtix"
   },
   {
@@ -2009,16 +2039,6 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/last-words-free-entry-dj-s-sydney-emo-night/203690",
    "image": "https://static.moshtix.com.au/uploads/353c5e73-6d5e-416d-a9c8-75f9e7cf81e7x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "Nowhere To Wear It Party - Sydney",
-   "date": "2027-01-23",
-   "time": "22:00",
-   "venue": "The Imperial Erskineville",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/nowhere-to-wear-it-party-sydney/202963",
-   "image": "https://static.moshtix.com.au/uploads/cea83ff0-bfa7-4960-8c16-1b533c9e1804x140x140",
    "source": "Moshtix"
   },
   {
@@ -2212,6 +2232,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "SnackPack Vol.2",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "venue": "Oxford Art Factory, Main Room",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/snackpack-vol-2/203708",
+   "image": "https://static.moshtix.com.au/uploads/5b7c9241-f95f-43ff-bd77-22e0d3ab1356x140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "La Boheme",
    "date": "2027-01-28",
    "time": "19:30",
@@ -2222,16 +2252,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "CARPENTER BRUT AUSTRALIA-TOUR.27 with guests SIERRA VEINS",
-   "date": "2027-01-28",
-   "time": "19:30",
-   "venue": "Liberty Hall",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27-with-guests-sierra-veins/198132",
-   "image": "https://static.moshtix.com.au/uploads/e86f16af-c4d7-431f-9ee7-bd2e06e1e067x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "LAPIS",
    "date": "2027-01-28",
    "time": "19:30",
@@ -2239,6 +2259,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/lapis/203417",
    "image": "https://static.moshtix.com.au/uploads/33f14346-f2c3-4898-8feb-b47f90be3c66x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "CARPENTER BRUT AUSTRALIA-TOUR.27 with guests SIERRA VEINS",
+   "date": "2027-01-28",
+   "time": "19:30",
+   "venue": "Liberty Hall",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27-with-guests-sierra-veins/198132",
+   "image": "https://static.moshtix.com.au/uploads/e86f16af-c4d7-431f-9ee7-bd2e06e1e067x140x140",
    "source": "Moshtix"
   },
   {
@@ -2292,16 +2322,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Rops1 & CV - The Takeover Tour",
-   "date": "2027-01-29",
-   "time": "19:30",
-   "venue": "Factory Theatre",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/rops1-cv-the-takeover-tour/199406",
-   "image": "https://static.moshtix.com.au/uploads/850f99bf-81d6-49da-a392-c6ada9d0f213x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "The Showcase",
    "date": "2027-01-29",
    "time": "19:30",
@@ -2309,6 +2329,16 @@ window.EVENT_DATA = {
    "category": "Stage & Screen",
    "url": "https://www.moshtix.com.au/v2/event/the-showcase/203839",
    "image": "https://static.moshtix.com.au/uploads/8e58ab4d-885b-4919-a1c0-9d745b6ae27cx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Rops1 & CV - The Takeover Tour",
+   "date": "2027-01-29",
+   "time": "19:30",
+   "venue": "Factory Theatre",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/rops1-cv-the-takeover-tour/199406",
+   "image": "https://static.moshtix.com.au/uploads/850f99bf-81d6-49da-a392-c6ada9d0f213x140x140",
    "source": "Moshtix"
   },
   {
@@ -2350,6 +2380,16 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/after-dark-w-flyss-drunken-sun-the-midnight-howlers/203992",
    "image": "https://static.moshtix.com.au/uploads/fe957991-6f81-4390-ba92-f920ae933cc4x140x140",
    "source": "Moshtix"
+  },
+  {
+   "name": "Chinese Laundry | FRIDAY 29 JAN 2027",
+   "date": "2027-01-29",
+   "time": "21:00",
+   "venue": "Chinese Laundry",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-friday-29-jan-2027/204035",
+   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "Albion Fridays ft. K-Time",
@@ -2530,6 +2570,16 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/lucha-fantastica-the-love-battle-sydney-adult-18-show-/203584",
    "image": "https://static.moshtix.com.au/uploads/7d5caa0c-5ac4-4535-b250-ab7b3678b7d3x140x140",
    "source": "Moshtix"
+  },
+  {
+   "name": "Chinese Laundry | SATURDAY 30 JAN 2027",
+   "date": "2027-01-30",
+   "time": "21:00",
+   "venue": "Chinese Laundry",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-saturday-30-jan-2027/204036",
+   "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
+   "source": "Ticketmaster"
   },
   {
    "name": "Andre Soueid presents the 11:11 Tour - Ivy Sydney",
@@ -2732,16 +2782,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Lvl 1 - Ella Jones",
-   "date": "2027-02-04",
-   "time": "19:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/lvl-1-ella-jones/201812",
-   "image": "https://static.moshtix.com.au/uploads/3d86e64c-7499-4061-ad7b-9a3cb49e3ce8x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Tony As Robbie",
    "date": "2027-02-04",
    "time": "19:00",
@@ -2749,6 +2789,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/tony-as-robbie/201717",
    "image": "https://static.moshtix.com.au/uploads/e70b41c4-8eac-42d5-bc11-8ad9e6b4a63fx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Lvl 1 - Ella Jones",
+   "date": "2027-02-04",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/lvl-1-ella-jones/201812",
+   "image": "https://static.moshtix.com.au/uploads/3d86e64c-7499-4061-ad7b-9a3cb49e3ce8x140x140",
    "source": "Moshtix"
   },
   {
@@ -2829,6 +2879,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/the-party-boys-salute-the-tatts/203798",
    "image": "https://static.moshtix.com.au/uploads/d592b488-dde7-4d8c-a9e3-8f0532fcc541x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "AFTER DARK W/ DIMI + CIVILIANS + JETHRO MORRIS",
+   "date": "2027-02-05",
+   "time": "20:00",
+   "venue": "The Lansdowne Hotel, Sydney",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/after-dark-w-dimi-civilians-jethro-morris/203358",
+   "image": "https://static.moshtix.com.au/uploads/1a8b511a-b33c-4249-b010-57bb682de276x140x140",
    "source": "Moshtix"
   },
   {
@@ -4712,13 +4772,13 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Thomas Green - Brainstorm",
+   "name": "Joshua Burnside",
    "date": "2027-03-13",
    "time": "19:00",
-   "venue": "Factory Theatre",
-   "category": "Comedy",
-   "url": "https://www.moshtix.com.au/v2/event/thomas-green-brainstorm/196626",
-   "image": "https://static.moshtix.com.au/uploads/9da46117-342f-4dcc-9c53-da00ae710556x140x140",
+   "venue": "The Vanguard",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/joshua-burnside/201888",
+   "image": "https://static.moshtix.com.au/uploads/ccab7617-fae9-464a-85a6-b4a308b37234x140x140",
    "source": "Moshtix"
   },
   {
@@ -4732,13 +4792,13 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Joshua Burnside",
+   "name": "Thomas Green - Brainstorm",
    "date": "2027-03-13",
    "time": "19:00",
-   "venue": "The Vanguard",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/joshua-burnside/201888",
-   "image": "https://static.moshtix.com.au/uploads/ccab7617-fae9-464a-85a6-b4a308b37234x140x140",
+   "venue": "Factory Theatre",
+   "category": "Comedy",
+   "url": "https://www.moshtix.com.au/v2/event/thomas-green-brainstorm/196626",
+   "image": "https://static.moshtix.com.au/uploads/9da46117-342f-4dcc-9c53-da00ae710556x140x140",
    "source": "Moshtix"
   },
   {
@@ -5088,6 +5148,16 @@ window.EVENT_DATA = {
    "venue": "Mrs Macquaries Point",
    "category": "Stage & Screen",
    "url": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-27-03-2027/event/1300653DE7B214B8",
+   "image": "https://s1.ticketm.net/dam/a/30e/9561eb0e-69f8-47cb-a928-7174e247b30e_ARTIST_PAGE_3_2.jpg",
+   "source": "Ticketmaster"
+  },
+  {
+   "name": "Aida on Sydney Harbour",
+   "date": "2027-03-28",
+   "time": "19:30",
+   "venue": "Mrs Macquaries Point",
+   "category": "Stage & Screen",
+   "url": "https://www.ticketmaster.com.au/aida-on-sydney-harbour-sydney-28-03-2027/event/1300653ECA33AC81",
    "image": "https://s1.ticketm.net/dam/a/30e/9561eb0e-69f8-47cb-a928-7174e247b30e_ARTIST_PAGE_3_2.jpg",
    "source": "Ticketmaster"
   }
