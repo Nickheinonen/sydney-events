@@ -1,5 +1,5 @@
 window.EVENT_DATA = {
- "generated": "2026-12-29T01:21:57.042Z",
+ "generated": "2026-12-29T22:56:43.493Z",
  "shelfOrder": [
   "Rock & Indie",
   "Comedy",
@@ -30,16 +30,6 @@ window.EVENT_DATA = {
    "url": "https://www.moshtix.com.au/v2/event/a-night-of-mercy-acoustic-show-featuring-mercy-barden-indra-monique-adelle/203041",
    "image": "https://static.moshtix.com.au/uploads/27fea1e7-f38a-49ac-8d93-5a9e03a04d0ax140x140",
    "source": "Moshtix"
-  },
-  {
-   "name": "2026 Sydney Comedy Revue",
-   "date": "2026-12-29",
-   "time": "20:30",
-   "venue": "State Theatre, Sydney",
-   "category": "Comedy",
-   "url": "https://www.ticketmaster.com.au/2026-sydney-comedy-revue-sydney-29-12-2026/event/130064F4C4B7472C",
-   "image": "https://s1.ticketm.net/dam/a/3e0/af1fda16-65ac-45dd-b2f2-5819bbb393e0_CUSTOM.jpg",
-   "source": "Ticketmaster"
   },
   {
    "name": "REGGAE & SOUL with PAT POWELL, JO FABRO & JAMES RYAN FUNKTET!",
@@ -392,12 +382,12 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Chinese Laundry Invites IVY LAB [FAREWELL TOUR]",
+   "name": "Chinese Laundry Invites IVY LAB [FAREWELL TOUR] + BADDIIBASS TAKEOVER FT. JAIDA-ROSE",
    "date": "2027-01-02",
    "time": "21:00",
    "venue": "Chinese Laundry",
    "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-ivy-lab-farewell-tour-/202298",
+   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-ivy-lab-farewell-tour-baddiibass-takeover-ft-jaida-rose/202298",
    "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_CUSTOM.jpg",
    "source": "Ticketmaster"
   },
@@ -922,16 +912,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Joni Mitchell: Take Me As I Am + Rainee Blake Full Band Show",
-   "date": "2027-01-10",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/joni-mitchell-take-me-as-i-am-rainee-blake-full-band-show/201014",
-   "image": "https://static.moshtix.com.au/uploads/80a69ba1-07dc-49d4-9690-70938bbd1758x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Lvl 1 - Almost Strangers",
    "date": "2027-01-10",
    "time": "17:00",
@@ -939,6 +919,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-almost-strangers/202875",
    "image": "https://static.moshtix.com.au/uploads/0d2e5310-698b-4851-8987-113d45e1853fx140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Joni Mitchell: Take Me As I Am + Rainee Blake Full Band Show",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/joni-mitchell-take-me-as-i-am-rainee-blake-full-band-show/201014",
+   "image": "https://static.moshtix.com.au/uploads/80a69ba1-07dc-49d4-9690-70938bbd1758x140x140",
    "source": "Moshtix"
   },
   {
@@ -1112,13 +1102,13 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Crime & the City Solution - Australian Acoustic Tour 2027",
+   "name": "IRAH (UK) [Chase & Status] | Sydney Cadman Boat Party",
    "date": "2027-01-15",
    "time": "19:00",
-   "venue": "The Vanguard",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/crime-the-city-solution-australian-acoustic-tour-2027/201159",
-   "image": "https://static.moshtix.com.au/uploads/66352646-5c36-46de-8e74-9eb7c4256b1cx140x140",
+   "venue": "Cadman Cruises",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/irah-uk-chase-status-sydney-cadman-boat-party/203926",
+   "image": "https://static.moshtix.com.au/uploads/2de71e77-b859-4316-b0d5-132eebb603f1x140x140",
    "source": "Moshtix"
   },
   {
@@ -1132,13 +1122,13 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "IRAH (UK) [Chase & Status] | Sydney Cadman Boat Party",
+   "name": "Crime & the City Solution - Australian Acoustic Tour 2027",
    "date": "2027-01-15",
    "time": "19:00",
-   "venue": "Cadman Cruises",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/irah-uk-chase-status-sydney-cadman-boat-party/203926",
-   "image": "https://static.moshtix.com.au/uploads/2de71e77-b859-4316-b0d5-132eebb603f1x140x140",
+   "venue": "The Vanguard",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/crime-the-city-solution-australian-acoustic-tour-2027/201159",
+   "image": "https://static.moshtix.com.au/uploads/66352646-5c36-46de-8e74-9eb7c4256b1cx140x140",
    "source": "Moshtix"
   },
   {
@@ -1162,6 +1152,16 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
+   "name": "H1GHR SEASON IN AUSTRALIA 2027",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "venue": "Liberty Hall",
+   "category": "Nightlife & Electronic",
+   "url": "https://www.moshtix.com.au/v2/event/h1ghr-season-in-australia-2027/202964",
+   "image": "https://static.moshtix.com.au/uploads/06b0c17f-1c96-45d2-8184-61f6a95bbccex140x140",
+   "source": "Moshtix"
+  },
+  {
    "name": "We Were There 'Were You?' 2027",
    "date": "2027-01-15",
    "time": "20:00",
@@ -1179,16 +1179,6 @@ window.EVENT_DATA = {
    "category": "Nightlife & Electronic",
    "url": "https://www.moshtix.com.au/v2/event/beresford-fridays/203973",
    "image": "https://static.moshtix.com.au/uploads/45e8c86e-38d3-42a2-9625-b12450d96ce3x140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "H1GHR SEASON IN AUSTRALIA 2027",
-   "date": "2027-01-15",
-   "time": "20:00",
-   "venue": "Liberty Hall",
-   "category": "Nightlife & Electronic",
-   "url": "https://www.moshtix.com.au/v2/event/h1ghr-season-in-australia-2027/202964",
-   "image": "https://static.moshtix.com.au/uploads/06b0c17f-1c96-45d2-8184-61f6a95bbccex140x140",
    "source": "Moshtix"
   },
   {
@@ -1622,16 +1612,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Bespoke Folk Music is BRINGING THE GOODS!",
-   "date": "2027-01-21",
-   "time": "19:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/bespoke-folk-music-is-bringing-the-goods-/201211",
-   "image": "https://static.moshtix.com.au/uploads/b25c85c6-104a-4229-a4f0-04aa8b47173bx140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Lvl 1 - 5 SIDED CUBE + FLUX STATE",
    "date": "2027-01-21",
    "time": "19:00",
@@ -1639,6 +1619,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-5-sided-cube-flux-state/200134",
    "image": "https://static.moshtix.com.au/uploads/9b9a50aa-550a-4e78-958a-aa8d6297a160x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Bespoke Folk Music is BRINGING THE GOODS!",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/bespoke-folk-music-is-bringing-the-goods-/201211",
+   "image": "https://static.moshtix.com.au/uploads/b25c85c6-104a-4229-a4f0-04aa8b47173bx140x140",
    "source": "Moshtix"
   },
   {
@@ -1702,16 +1692,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "HERETICS [FREE ENTRY]",
-   "date": "2027-01-22",
-   "time": "19:00",
-   "venue": "Oxford Art Factory, Gallery Bar",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/heretics-free-entry-/203849",
-   "image": "https://static.moshtix.com.au/uploads/f46a9c18-c949-404d-8c80-e04b8f561bc5x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Afronesian Roots & Soul Presents The Reggae Rise Up Sessions",
    "date": "2027-01-22",
    "time": "19:00",
@@ -1719,6 +1699,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/afronesian-roots-soul-presents-the-reggae-rise-up-sessions/201583",
    "image": "https://static.moshtix.com.au/uploads/81900cbf-0b01-458a-84ef-749093d6fe30x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "HERETICS [FREE ENTRY]",
+   "date": "2027-01-22",
+   "time": "19:00",
+   "venue": "Oxford Art Factory, Gallery Bar",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/heretics-free-entry-/203849",
+   "image": "https://static.moshtix.com.au/uploads/f46a9c18-c949-404d-8c80-e04b8f561bc5x140x140",
    "source": "Moshtix"
   },
   {
@@ -2062,16 +2052,6 @@ window.EVENT_DATA = {
    "source": "Ticketmaster"
   },
   {
-   "name": "Lvl 1 - Tired AF",
-   "date": "2027-01-24",
-   "time": "17:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/lvl-1-tired-af/201950",
-   "image": "https://static.moshtix.com.au/uploads/792cf3af-ac2f-48bc-ad7c-d5da8ce957a7x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Remembering Whitney",
    "date": "2027-01-24",
    "time": "17:00",
@@ -2079,6 +2059,16 @@ window.EVENT_DATA = {
    "category": "Rock & Indie",
    "url": "https://www.moshtix.com.au/v2/event/remembering-whitney/198904",
    "image": "https://static.moshtix.com.au/uploads/80bf4e53-64f1-4bff-a65a-8cec122c0d36x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Lvl 1 - Tired AF",
+   "date": "2027-01-24",
+   "time": "17:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/lvl-1-tired-af/201950",
+   "image": "https://static.moshtix.com.au/uploads/792cf3af-ac2f-48bc-ad7c-d5da8ce957a7x140x140",
    "source": "Moshtix"
   },
   {
@@ -2212,16 +2202,6 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "Arsène DeLay & Charlie Wooton",
-   "date": "2027-01-28",
-   "time": "19:00",
-   "venue": "Lazybones Lounge Restaurant & Bar",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/ars-ne-delay-charlie-wooton/202086",
-   "image": "https://static.moshtix.com.au/uploads/09f769cc-dcaf-4931-9d0c-60775feae151x140x140",
-   "source": "Moshtix"
-  },
-  {
    "name": "Lvl 1 - Imaginary Numbers",
    "date": "2027-01-28",
    "time": "19:00",
@@ -2229,6 +2209,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/lvl-1-imaginary-numbers/201369",
    "image": "https://static.moshtix.com.au/uploads/ad485eeb-20df-43e6-96be-9826a999d012x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "Arsène DeLay & Charlie Wooton",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "venue": "Lazybones Lounge Restaurant & Bar",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/ars-ne-delay-charlie-wooton/202086",
+   "image": "https://static.moshtix.com.au/uploads/09f769cc-dcaf-4931-9d0c-60775feae151x140x140",
    "source": "Moshtix"
   },
   {
@@ -2318,17 +2308,7 @@ window.EVENT_DATA = {
    "venue": "Lazybones Lounge Restaurant & Bar",
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/a-night-of-pop-icons-feat-carl-de-villa/203490",
-   "image": "https://static.moshtix.com.au/uploads/c63e94c8-91fa-4bd0-830f-79c416c6fb0bx140x140",
-   "source": "Moshtix"
-  },
-  {
-   "name": "The Showcase",
-   "date": "2027-01-29",
-   "time": "19:30",
-   "venue": "The Vanguard",
-   "category": "Stage & Screen",
-   "url": "https://www.moshtix.com.au/v2/event/the-showcase/203839",
-   "image": "https://static.moshtix.com.au/uploads/8e58ab4d-885b-4919-a1c0-9d745b6ae27cx140x140",
+   "image": "https://static.moshtix.com.au/uploads/a571cd89-fad7-4ee6-927f-f7d97258fdf5x140x140",
    "source": "Moshtix"
   },
   {
@@ -2339,6 +2319,16 @@ window.EVENT_DATA = {
    "category": "Soul, Jazz & Global",
    "url": "https://www.moshtix.com.au/v2/event/rops1-cv-the-takeover-tour/199406",
    "image": "https://static.moshtix.com.au/uploads/850f99bf-81d6-49da-a392-c6ada9d0f213x140x140",
+   "source": "Moshtix"
+  },
+  {
+   "name": "The Showcase",
+   "date": "2027-01-29",
+   "time": "19:30",
+   "venue": "The Vanguard",
+   "category": "Stage & Screen",
+   "url": "https://www.moshtix.com.au/v2/event/the-showcase/203839",
+   "image": "https://static.moshtix.com.au/uploads/8e58ab4d-885b-4919-a1c0-9d745b6ae27cx140x140",
    "source": "Moshtix"
   },
   {
@@ -2502,13 +2492,13 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "ZIPPER (VIC)",
+   "name": "TearShxtUp & Phi11a: ITS ALL RED TOUR! | Sydney",
    "date": "2027-01-30",
    "time": "19:00",
-   "venue": "The Vanguard",
-   "category": "Rock & Indie",
-   "url": "https://www.moshtix.com.au/v2/event/zipper-vic-/203845",
-   "image": "https://static.moshtix.com.au/uploads/c9d7cab7-2e00-44b9-b5f0-e66151746f01x140x140",
+   "venue": "The Lansdowne Hotel, Sydney",
+   "category": "Soul, Jazz & Global",
+   "url": "https://www.moshtix.com.au/v2/event/tearshxtup-phi11a-its-all-red-tour-sydney/198716",
+   "image": "https://static.moshtix.com.au/uploads/d98a3d2c-7b59-4f0c-b357-1cde0c1f9fd0x140x140",
    "source": "Moshtix"
   },
   {
@@ -2522,13 +2512,13 @@ window.EVENT_DATA = {
    "source": "Moshtix"
   },
   {
-   "name": "TearShxtUp & Phi11a: ITS ALL RED TOUR! | Sydney",
+   "name": "ZIPPER (VIC)",
    "date": "2027-01-30",
    "time": "19:00",
-   "venue": "The Lansdowne Hotel, Sydney",
-   "category": "Soul, Jazz & Global",
-   "url": "https://www.moshtix.com.au/v2/event/tearshxtup-phi11a-its-all-red-tour-sydney/198716",
-   "image": "https://static.moshtix.com.au/uploads/d98a3d2c-7b59-4f0c-b357-1cde0c1f9fd0x140x140",
+   "venue": "The Vanguard",
+   "category": "Rock & Indie",
+   "url": "https://www.moshtix.com.au/v2/event/zipper-vic-/203845",
+   "image": "https://static.moshtix.com.au/uploads/c9d7cab7-2e00-44b9-b5f0-e66151746f01x140x140",
    "source": "Moshtix"
   },
   {
